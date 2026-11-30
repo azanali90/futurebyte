@@ -36,6 +36,14 @@ export default function RootLayout({
     <html lang="en">
       <body>
 
+        {/* Ahrefs Web Analytics */}
+        <Script
+          id="ahrefs-analytics"
+          src="https://analytics.ahrefs.com/analytics.js"
+          data-key="kAT1TTw0fBAjeBLUiCvAuA"
+          strategy="afterInteractive"
+        />
+
         {/* Ad Script 1 */}
         <Script
           id="ad-zone-12338656"
