@@ -20,7 +20,7 @@ export const metadata = {
   other: {
     "google-adsense-account": "ca-pub-1841843726454987",
     "google-site-verification":
-      "7B_vYaTIdNTSwjuzgWovkM98DkKUeub9-FCVVtd5lmI",
+      "xb7mYnP9nMIi0xGJbFxeJNUpmhxXKvAYxk8tUbzfrq0",
   },
   alternates: {
     canonical: "/",
@@ -35,7 +35,6 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
-
         {/* Ahrefs Web Analytics */}
         <Script
           id="ahrefs-analytics"
@@ -72,7 +71,6 @@ export default function RootLayout({
         <Header />
         <main>{children}</main>
         <Footer />
-
       </body>
     </html>
   );
