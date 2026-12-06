@@ -1,6 +1,5 @@
 import Link from "next/link";
 import ArticleCard from "@/components/ArticleCard";
-import AdSlot from "@/components/AdSlot";
 import { ARTICLES, byDate, type Article } from "@/lib/articles";
 import type { ReactNode } from "react";
 import { CATEGORIES } from "@/lib/site";
@@ -13,12 +12,9 @@ export default function Home() {
 
   return (
     <>
-      {/* Banner Ad - Below Header */}
-      <AdSlot />
-
       {/* Hero Section */}
-      <section className="glow-hero bg-navy text-white">
-        <div className="relative mx-auto max-w-6xl px-4 py-16 sm:py-24">
+      <section className="glow-hero bg-navy text-white w-full min-h-[420px] sm:min-h-[480px] flex items-center">
+        <div className="relative mx-auto w-full max-w-6xl px-4 py-14 sm:py-20">
           <p className="hero-eyebrow">
             <span aria-hidden="true" />
             Your next discovery starts here
