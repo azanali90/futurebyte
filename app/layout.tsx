@@ -1,5 +1,4 @@
 import "./globals.css";
-import Script from "next/script";
 import type { ReactNode } from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -34,19 +33,9 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
-
-        {/* Ahrefs Web Analytics */}
-        <Script
-          id="ahrefs-analytics"
-          src="https://analytics.ahrefs.com/analytics.js"
-          data-key="kAT1TTw0fBAjeBLUiCvAuA"
-          strategy="afterInteractive"
-        />
-
         <Header />
         <main>{children}</main>
         <Footer />
-
       </body>
     </html>
   );
